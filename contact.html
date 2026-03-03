@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="assests/css/style.css">
+    <style>
+        .contact-section {
+    padding: 80px 10%;
+    background-color: #fcfcfc;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+.contact-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.contact-header h2 {
+    font-size: 2.8rem;
+    color: #1a1a1a;
+    letter-spacing: -1px;
+}
+
+.contact-header p {
+    color: #666;
+    font-size: 1.1rem;
+}
+
+.contact-container {
+    display: flex;
+    gap: 60px;
+    max-width: 1100px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 50px;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.05);
+}
+
+.contact-info, .contact-form {
+    flex: 1;
+}
+
+.info-box h3 {
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+    color: #e67e22; 
+}
+
+.info-box p {
+    margin-bottom: 20px;
+    color: #444;
+    line-height: 1.6;
+}
+
+.social-links p {
+    font-weight: bold;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.social-links a {
+    color: #1a1a1a;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: #e67e22;
+}
+
+/* Form Styling */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group input, 
+.form-group textarea, 
+.form-group select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #eee;
+    background-color: #f9f9f9;
+    border-radius: 6px;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.3s;
+}
+
+.form-group input:focus, 
+.form-group textarea:focus {
+    border-color: #e67e22;
+    background-color: #fff;
+    box-shadow: 0 0 8px rgba(230, 126, 34, 0.1);
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 16px;
+    background: #1a1a1a;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #e67e22;
+    transform: translateY(-2px);
+}
+
+/* Responsive View */
+@media (max-width: 850px) {
+    .contact-container {
+        flex-direction: column;
+        padding: 30px;
+    }
+    .contact-header h2 {
+        font-size: 2.2rem;
+    }
+}
+    </style> 
+</head>
+<body>
+
+      <div id="navbar"></div>
+<section class="contact-section">
+    <div class="contact-header">
+        <span>Inquiries</span>
+        <h2>Get In Touch</h2>
+        <p>Have a question or looking for a custom commission? I'd love to hear from you!</p>
+    </div>
+
+    <div class="contact-container">
+        <div class="contact-info">
+            <div class="info-box">
+                <h3>Contact Details</h3>
+                <p><strong>Email:</strong> hello@yourartgallery.com</p>
+                <p><strong>Phone:</strong> +00000000</p>
+                <p><strong>Studio:</strong> Art Colony, Karachi, Pakistan</p>
+            </div>
+            
+            <div class="social-links">
+                <p>Follow the journey:</p>
+                <div class="links-wrapper">
+                    <a href="#">Instagram</a>
+                    <a href="#">Pinterest</a>
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <form action="#">
+                <div class="form-group">
+                    <input type="text" placeholder="Full Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <div class="form-group">
+                    <select required>
+                        <option value="" disabled selected>Subject of Inquiry</option>
+                        <option value="commission">Commission a Painting</option>
+                        <option value="purchase">Purchase Artwork</option>
+                        <option value="collaboration">Collaboration</option>
+                        <option value="general">General Inquiry</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Tell me more about your project..." rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </div>
+</section>
+<div id="ft"></div>
+
+<script src="assests/js/nav footer.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+</body>
+</html>
+        

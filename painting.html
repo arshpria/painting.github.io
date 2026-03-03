@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Art Gallery</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+
+    <link rel="stylesheet" href="assests/css/style.css">
+    <style>
+        :root {
+    --card-bg: #ffffff;    
+    --accent: #c5a059;     
+    --text-main: #1a1a1a;  
+    --text-dim: #666666;   
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            overflow-x: hidden;
+        }
+        header {
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(255,255,255,0.3), rgba(255,255,255,0.3)), 
+                url('https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?q=80&w=1600') center/cover;
+    border-bottom: 2px solid var(--accent);
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 8vw, 5rem);
+            margin: 0;
+            letter-spacing: 8px;
+            text-transform: uppercase;
+            color: var(--accent); 
+            
+}
+        
+
+        header p {
+            font-size: 1.1rem;
+            color: var(--accent);
+            letter-spacing: 4px;
+            margin-top: 10px;
+            text-transform: uppercase;
+        }
+
+        /* Gallery Section */
+        .container {
+            max-width: 1300px;
+            margin: -100px auto 100px; 
+            padding: 0 20px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+            gap: 40px;
+        }
+        .painting-card {
+            background: var(--card-bg);
+            border: 1px solid #333;
+            overflow: hidden;
+            position: relative;
+            transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        .img-container {
+            width: 100%;
+            height: 500px;
+            overflow: hidden;
+        }
+
+        .painting-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s ease;
+        }
+
+        .painting-card:hover img {
+            transform: scale(1.1) rotate(1deg);
+            filter: brightness(70%);
+        }
+
+        /* Card Content */
+        .content {
+            padding: 25px;
+            position: relative;
+            z-index: 2;
+            background: var(--card-bg);
+        }
+
+        .content h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            margin: 0 0 10px 0;
+            color: var(--accent);
+        }
+
+        .content p {
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            margin: 5px 0;
+            font-weight: 300;
+        }
+
+        .price {
+            display: inline-block;
+            margin-top: 15px;
+            font-weight: bold;
+            color: var(--text-main);
+            border-bottom: 1px solid var(--accent);
+        }
+        .badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(197, 160, 89, 0.9);
+            color: black;
+            padding: 5px 15px;
+            font-size: 0.7rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            z-index: 5;
+        }
+
+        footer {
+            text-align: center;
+            padding: 80px 20px;
+            border-top: 1px solid #333;
+        }
+
+        .contact-btn {
+            background: transparent;
+            color: var(--accent);
+            border: 1px solid var(--accent);
+            padding: 15px 50px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.4s;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .contact-btn:hover {
+            background: var(--accent);
+            color: #000;
+            box-shadow: 0 0 20px rgba(197, 160, 89, 0.4);
+        }
+
+        @media (max-width: 600px) {
+            .gallery-grid { grid-template-columns: 1fr; }
+            .img-container { height: 400px; }
+        }
+    </style>
+</head>
+<body>
+  <div id="navbar"></div>
+<header>
+    <h1>The Master's Vault</h1>
+    <p>Hand-crafted Originality</p>
+</header>
+
+<div class="container">
+    <div class="gallery-grid">
+        <div class="painting-card">
+            <span class="badge">Limited Edition</span>
+            <div class="img-container">
+                <img src="https://images.unsplash.com/photo-1549490349-8643362247b5?w=600" alt="Art">
+            </div>
+            <div class="content">
+                <h3>Velvet Whispers</h3>
+                <p>Oil on Premium Linen | 48" x 60"</p>
+                <span class="price">$2,400</span>
+            </div>
+        </div>
+
+        <div class="painting-card">
+            <div class="img-container">
+                <img src="assests/images/g1 (2).jpg" alt="Art">
+            </div>
+            <div class="content">
+                <h3>Nebula Bloom</h3>
+                <p>Acrylic & Gold Leaf | 36" x 36"</p>
+                <span class="price">$1,850</span>
+            </div>
+        </div>
+
+        <div class="painting-card">
+            <span class="badge">Sold Out</span>
+            <div class="img-container">
+                <img src="assests/images/g1 (1).jpg" alt="Art">
+            </div>
+            <div class="content">
+                <h3>Rustic Solitude</h3>
+                <p>Mixed Media | 24" x 30"</p>
+                <span class="price">Private Collection</span>
+            </div>
+        </div>
+
+        <div class="painting-card">
+            <div class="img-container">
+                <img src="https://images.unsplash.com/photo-1536924940846-227afb31e2a5?w=600" alt="Art">
+            </div>
+            <div class="content">
+                <h3>Liquid Emotion</h3>
+                <p>Impasto Technique | 40" x 40"</p>
+                <span class="price">$3,100</span>
+            </div>
+        </div>
+
+        <div class="painting-card">
+            <div class="img-container">
+                <img src="https://images.unsplash.com/photo-1459908676235-d5f02a50184b?w=600" alt="Art">
+            </div>
+            <div class="content">
+                <h3>Shattered Light</h3>
+                <p>Oil on Canvas | 30" x 48"</p>
+                <span class="price">$1,200</span>
+            </div>
+        </div>
+
+        <div class="painting-card">
+            <span class="badge">New Release</span>
+            <div class="img-container">
+                <img src="https://images.unsplash.com/photo-1541119638723-c51cbe2262aa?w=600" alt="Art">
+            </div>
+            <div class="content">
+                <h3>Midnight Canvas</h3>
+                <p>Ink and Charcoal | 12" x 18"</p>
+                <span class="price">$550</span>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="ft"></div>
+<script src="assests/js/nav footer.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+
+</body>
+</html>
+   

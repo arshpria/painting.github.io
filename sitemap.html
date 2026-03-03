@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sitemap Flow Diagram</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="assests/css/style.css">
+<style>
+
+#sit{
+    margin-top: 100px ;
+    margin-bottom: 100px;
+}
+body{
+    background:#f4f6f9;
+}
+
+.tree ul {
+    padding-top: 20px;
+    position: relative;
+    transition: 0.5s;
+}
+
+.tree li {
+    float: left;
+    text-align: center;
+    list-style-type: none;
+    position: relative;
+    padding: 20px 5px 0 5px;
+    transition: 0.5s;
+}
+
+/* Connectors */
+
+.tree li::before, .tree li::after{
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 50%;
+    border-top: 2px solid #0d6efd;
+    width: 50%;
+    height: 20px;
+}
+
+.tree li::after{
+    right: auto;
+    left: 50%;
+    border-left: 2px solid #0d6efd;
+}
+
+.tree li:only-child::after, 
+.tree li:only-child::before {
+    display: none;
+}
+
+.tree li:only-child{
+    padding-top: 0;
+}
+
+.tree li:first-child::before, 
+.tree li:last-child::after{
+    border: 0 none;
+}
+
+.tree li:last-child::before{
+    border-right: 2px solid #0d6efd;
+    border-radius: 0 5px 0 0;
+}
+
+.tree li:first-child::after{
+    border-radius: 5px 0 0 0;
+}
+
+.tree ul ul::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    border-left: 2px solid #0d6efd;
+    width: 0;
+    height: 20px;
+}
+
+.tree li a{
+    border: 2px solid #0d6efd;
+    padding: 8px 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    border-radius: 6px;
+    display: inline-block;
+    background: #fff;
+    transition: 0.3s;
+}
+
+.tree li a:hover{
+    background: #0d6efd;
+    color: #fff;
+}
+
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+</style>
+</head>
+<body>
+<div id="navbar"></div>
+<div  id="sit">
+<div class="container text-center">
+    <h2 class="fw-bold mb-4 mt-5 ">Website Sitemap Flow Diagram</h2>
+</div>
+
+<div class="tree container clearfix">
+<ul>
+    <li>
+        <a href="index.html">Home</a>
+        <ul>
+
+            <li>
+                <a href="about.html">About</a>
+                <ul>
+                    <li><a href="about.html#faq">FAQs</a></li>
+                </ul>
+            </li>
+
+            <li><a href="gallery.html">Gallery</a></li>
+
+            <li><a href="painting.html">Paintings</a></li>
+
+            <li>
+                <a href="variety of painting.html">Variety Of Paintings</a>
+                <ul>
+                    <li><a href="variety of painting.html#abstract">Abstract</a></li>
+                    <li><a href="variety of painting.html#Landscape">Landscape</a></li>
+                    <li><a href="variety of painting.html#Flower">Flower</a></li>
+                    <li><a href="variety of painting.html#Nature">Nature</a></li>
+                    <li><a href="variety of painting.html#Figurative">Figurative</a></li>
+                    <li><a href="variety of painting.html#Religious">Religious</a></li>
+                </ul>
+            </li>
+
+            <li>
+                <a href="colours.html">Colour</a>
+                <ul>
+                    <li><a href="colours.html#Acrylic">Acrylic</a></li>
+                    <li><a href="colours.html#Ball">Ball Pen</a></li>
+                    <li><a href="colours.html#Charcoal">Charcoal</a></li>
+                    <li><a href="colours.html#Oil">Oil</a></li>
+                    <li><a href="colours.html#Water">Water</a></li>
+                    <li><a href="colours.html#Poster">Poster</a></li>
+                    <li><a href="colours.html#Enamel">Enamel</a></li>
+                    <li><a href="colours.html#Ink">Ink</a></li>
+                </ul>
+            </li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+    </li>
+</ul>
+</div>
+</div>
+<div id="ft"></div>
+<script src="assests/js/nav footer.js"></script>
+
+              <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+
+</body>
+</html>

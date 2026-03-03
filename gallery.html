@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="assests/css/style.css">
+    <style>
+        /* Page Setup */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #fafafa;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Header Style */
+.gallery-header {
+    text-align: center;
+    padding: 80px 20px 40px;
+}
+
+.gallery-header h1 {
+    font-size: 3rem;
+    color: #1a1a1a;
+    letter-spacing: -1px;
+    margin-bottom: 10px;
+}
+
+.divider {
+    height: 4px;
+    width: 60px;
+    background: #e67e22; /* Accent color */
+    margin: 0 auto 20px;
+}
+
+.gallery-header p {
+    color: #888;
+    font-size: 1.1rem;
+}
+
+/* Grid Layout */
+.art-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+    padding: 0 40px 80px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Art Piece Styling */
+.art-piece {
+    position: relative;
+    background: #fff;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+    transition: all 0.4s ease;
+}
+
+.art-piece img {
+    width: 100%;
+    height: 450px; /* Alag page par images badi achi lagti hain */
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* Hover Effects */
+.art-piece:hover {
+    box-shadow: 0 25px 50px rgba(0,0,0,0.1);
+    transform: translateY(-5px);
+}
+
+.art-piece:hover img {
+    transform: scale(1.08);
+}
+
+/* Overlay Text */
+.art-meta {
+    padding: 20px;
+    background: #fff;
+    border-top: 1px solid #eee;
+}
+
+.art-meta .category {
+    font-size: 0.75rem;
+    color: #e67e22;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.art-meta h3 {
+    margin: 5px 0 0;
+    font-size: 1.25rem;
+    color: #333;
+}
+    </style>
+</head>
+<body>
+      <div id="navbar"></div>
+    <div class="gallery-header">
+    <h1>The Art Gallery</h1>
+    <div class="divider"></div>
+    <p>every brushstroke tells its own story.</p>
+</div>
+
+<main class="art-gallery">
+    <div class="art-piece">
+        <img src="https://plus.unsplash.com/premium_photo-1664013263421-91e3a8101259?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cGFpbnRpbmd8ZW58MHx8MHx8fDA%3D" alt="Art Name">
+        <div class="art-meta">
+            <span class="category">Oil Painting</span>
+            <h3>The Silent Forest</h3>
+        </div>
+    </div>
+
+    <div class="art-piece">
+        <img src="https://images.unsplash.com/photo-1579541814924-49fef17c5be5?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fHBhaW50aW5nfGVufDB8fDB8fHww" alt="Art Name">
+        <div class="art-meta">
+            <span class="category">Sketch</span>
+            <h3>Urban Solitude</h3>
+        </div>
+    </div>
+
+    <div class="art-piece">
+        <img src="assests/images/g2.jpg" alt="Art Name">
+        <div class="art-meta">
+            <span class="category">Acrylic</span>
+            <h3>Vibrant Dreams</h3>
+        </div>
+    </div>
+    <div class="art-piece">
+        <img src="https://plus.unsplash.com/premium_photo-1664640458839-000c310875fa?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fHBhaW50aW5nfGVufDB8fDB8fHww" alt="Art Name">
+        <div class="art-meta">
+            <span class="category">Sketch</span>
+            <h3>Urban Solitude</h3>
+        </div>
+    </div>
+    <div class="art-piece">
+        <img src="assests/images/g3.jpg" alt="Art Name">
+        <div class="art-meta">
+            <span class="category">Sketch</span>
+            <h3>Urban Solitude</h3>
+        </div>
+    </div>
+    <div class="art-piece">
+        <img src="assests/images/G5.jpg" alt="Art Name">
+        <div class="art-meta">
+            <span class="category">Sketch</span>
+            <h3>Urban Solitude</h3>
+        </div>
+    </div>
+     <div class="art-piece">
+        <img src="assests/images/pexels-anniroenkae-2693212.jpg" alt="Art Name">
+        <div class="art-meta">
+            <span class="category">Sketch</span>
+            <h3>Urban Solitude</h3>
+        </div>
+    </div>
+     <div class="art-piece">
+        <img src="assests/images/G5.jpg" alt="Art Name">
+        <div class="art-meta">
+            <span class="category">Sketch</span>
+            <h3>Urban Solitude</h3>
+        </div>
+    </div>
+     <div class="art-piece">
+        <img src="assests/images/G4.jpg" alt="Art Name">
+        <div class="art-meta">
+            <span class="category">Sketch</span>
+            <h3>Urban Solitude</h3>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+    </main>
+<div id="ft"></div>
+    <script src="assests/js/nav footer.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+</body>
+</html>

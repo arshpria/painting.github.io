@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Colours</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<link rel="stylesheet" href="assests/css/style.css">
+
+<style>
+:root {
+    --gold-primary: #D4AF37;
+    --gold-soft: #fcf8e8;
+    --pure-white: #ffffff;
+    --text-dark: #2c2c2c;
+    --border-light: #eeeeee;
+}
+
+body {
+    font-family: 'Playfair Display', serif;
+    background-color: var(--pure-white);
+    color: var(--text-dark);
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 2px solid var(--gold-primary);
+}
+
+header h1 {
+    font-size: 3rem;
+    color: var(--gold-primary);
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.colour-section {
+    margin-bottom: 70px;
+}
+
+.colour-title {
+    font-size: 1.8rem;
+    color: var(--gold-primary);
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    border-left: 5px solid var(--gold-primary);
+    padding-left: 15px;
+}
+
+.row {
+    display: flex;
+    gap: 30px;
+    flex-wrap: nowrap;   
+}
+
+.art-card {
+    width: 33.33%;      
+    border: 1px solid var(--border-light);
+    transition: 0.3s;
+    overflow: hidden;
+    background: #fff;
+}
+
+
+.art-card:hover {
+    border-color: var(--gold-primary);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.art-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-bottom: 3px solid var(--gold-primary);
+}
+
+.art-info {
+    padding: 20px;
+    text-align: center;
+}
+
+.art-info h3 {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .art-card {
+        flex: 1 1 calc(50% - 15px);
+    }
+}
+
+@media (max-width: 576px) {
+    .art-card {
+        flex: 1 1 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+    <div id="navbar"></div>
+
+<header>
+    <h1>Colours Collection</h1>
+</header>
+
+<div class="container">
+
+    <div class="colour-section">
+        <h2 class="colour-title" id="Acrylic">Acrylic Colour</h2>
+        <div class="row">
+            <div class="art-card"><img src="assests/images/ar1.jpg"><div class="art-info"><h3>Acrylic Art 1</h3></div></div>
+            <div class="art-card"><img src="assests/images/ar2.jpg"><div class="art-info"><h3>Acrylic Art 2</h3></div></div>
+            <div class="art-card"><img src="assests/images/22.jpg"><div class="art-info"><h3>Acrylic Art 3</h3></div></div>
+        </div>
+    </div>
+
+
+    <div class="colour-section">
+        <h2 class="colour-title" id="Ball">Ball Point Pen</h2>
+        <div class="row">
+            <div class="art-card"><img src="assests/images/333 (1).jpg"><div class="art-info"><h3>Pen Sketch 1</h3></div></div>
+            <div class="art-card"><img src="assests/images/333 (2).jpg"><div class="art-info"><h3>Pen Sketch 2</h3></div></div>
+            <div class="art-card"><img src="assests/images/333 (3).jpg"><div class="art-info"><h3>Pen Sketch 3</h3></div></div>
+        </div>
+    </div>
+
+   
+    <div class="colour-section">
+        <h2 class="colour-title" id="Charcoal">Charcoal</h2>
+        <div class="row">
+            <div class="art-card"><img src="assests/images/44 (1).jpg"><div class="art-info"><h3>Charcoal Art 1</h3></div></div>
+            <div class="art-card"><img src="assests/images/44 (2).jpg"><div class="art-info"><h3>Charcoal Art 2</h3></div></div>
+            <div class="art-card"><img src="assests/images/aaaa1.jpg"><div class="art-info"><h3>Charcoal Art 3</h3></div></div>
+        </div>
+    </div>
+
+    <div class="colour-section">
+        <h2 class="colour-title" id="Oil">Oil Colour</h2>
+        <div class="row">
+            <div class="art-card"><img src="assests/images/fff (1).jpg"><div class="art-info"><h3>Oil Art 1</h3></div></div>
+            <div class="art-card"><img src="assests/images/fff (2).jpg"><div class="art-info"><h3>Oil Art 2</h3></div></div>
+            <div class="art-card"><img src="assests/images/fff (3).jpg"><div class="art-info"><h3>Oil Art 3</h3></div></div>
+        </div>
+    </div>
+
+   
+    <div class="colour-section">
+        <h2 class="colour-title" id="Water">Water Colour</h2>
+        <div class="row">
+            <div class="art-card"><img src="assests/images/llo (1).jpg"><div class="art-info"><h3>Water Art 1</h3></div></div>
+            <div class="art-card"><img src="assests/images/llo (2).jpg"><div class="art-info"><h3>Water Art 2</h3></div></div>
+            <div class="art-card"><img src="assests/images/llo (3).jpg"><div class="art-info"><h3>Water Art 3</h3></div></div>
+        </div>
+    </div>
+
+    <!-- 6 Poster -->
+    <div class="colour-section">
+        <h2 class="colour-title" id="Poster">Poster Colour</h2>
+        <div class="row">
+            <div class="art-card"><img src="assests/images/p1.jpg"><div class="art-info"><h3>Poster Art 1</h3></div></div>
+            <div class="art-card"><img src="assests/images/sw (1).jpg"><div class="art-info"><h3>Poster Art 2</h3></div></div>
+            <div class="art-card"><img src="assests/images/sw (2).jpg"><div class="art-info"><h3>Poster Art 3</h3></div></div>
+        </div>
+    </div>
+
+    <!-- 7 Enamel -->
+    <div class="colour-section">
+        <h2 class="colour-title" id="Enamel">Enamel Colour</h2>
+        <div class="row">
+            <div class="art-card"><img src="assests/images/e1.jpg"><div class="art-info"><h3>Enamel Art 1</h3></div></div>
+            <div class="art-card"><img src="assests/images/e2.jpg"><div class="art-info"><h3>Enamel Art 2</h3></div></div>
+            <div class="art-card"><img src="assests/images/000.jpg"><div class="art-info"><h3>Enamel Art 3</h3></div></div>
+        </div>
+    </div>
+
+    <!-- 8 Ink -->
+    <div class="colour-section">
+        <h2 class="colour-title" id="Ink ">Ink Colour</h2>
+        <div class="row">
+            <div class="art-card"><img src="assests/images/001 (1).jpg"><div class="art-info"><h3>Ink Art 1</h3></div></div>
+            <div class="art-card"><img src="assests/images/001 (2).jpg"><div class="art-info"><h3>Ink Art 2</h3></div></div>
+            <div class="art-card"><img src="assests/images/001 (3).jpg"><div class="art-info"><h3>Ink Art 3</h3></div></div>
+        </div>
+    </div>
+
+</div>
+
+<div id="ft"></div>
+<script src="assests/js/nav footer.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+</body>
+</html>
+
